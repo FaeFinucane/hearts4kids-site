@@ -1,0 +1,196 @@
+{
+  "published_pages": 4,
+  "public_assets": [
+    {
+      "path": "/assets/images/friends-of-fiji.png",
+      "size": 24985,
+      "sha256": "c875b290a6172594a2330ca7e5a38a3c5c9e2f2ecdb3304522194d31f4a163c0",
+      "original_path": "/wp-content/uploads/2018/11/FOF-300x120.png"
+    },
+    {
+      "path": "/assets/images/romac.png",
+      "size": 23455,
+      "sha256": "50558ab9685ea784aebf0169bc5b5cbcb19549099266a072ef1d4bce4158684d",
+      "original_path": "/wp-content/uploads/2018/11/Romac-300x64.png"
+    },
+    {
+      "path": "/assets/images/keeley-lawson.png",
+      "size": 121357,
+      "sha256": "7e9c757e390edf97267916ed84288ee5c001500d0e37b43eeccb32a970c495f3",
+      "original_path": "/wp-content/uploads/2018/11/bio_10421610_10153024977591383_7609559462481684192_n.png"
+    },
+    {
+      "path": "/assets/images/john-wright.png",
+      "size": 110965,
+      "sha256": "bf0ae99c0481caeb9585da7816195c3f045498d4c0400a21d0aa8734eb37c248",
+      "original_path": "/wp-content/uploads/2018/11/bio_John-Wright.png"
+    },
+    {
+      "path": "/assets/images/kirsten-finucane.png",
+      "size": 116900,
+      "sha256": "35766780a602e6e6dacbcc76586fcdb7d79edaba9f6ec172763f66469b2c7721",
+      "original_path": "/wp-content/uploads/2018/11/bio_Kirsten-w-Baby-Patient.png"
+    },
+    {
+      "path": "/assets/images/child-in-hospital.jpg",
+      "size": 237059,
+      "sha256": "d90f64b6055420c42639a63519c5cb26596506d34c5c0a54f5ec73026c5064ae",
+      "original_path": "/wp-content/uploads/2018/11/fmBj5-2Q.jpeg"
+    },
+    {
+      "path": "/assets/images/hearts4kids-logo.png",
+      "size": 159460,
+      "sha256": "c87f6998a44fa12ff6b6eb1f3c69434002ce8222ec9c7d46a48700ae7962c479",
+      "original_path": "/wp-content/uploads/2018/11/logo_white_bg.png"
+    },
+    {
+      "path": "/assets/images/patient-smiling.jpg",
+      "size": 261468,
+      "sha256": "99a25a7cf2aa341a766522dc2e137ca4495a5b34610d5abc036e5bb4f85b1655",
+      "original_path": "/wp-content/uploads/2018/11/qhNrjeJg.jpeg"
+    },
+    {
+      "path": "/assets/images/operating-team.jpg",
+      "size": 273967,
+      "sha256": "1b301da04d430bfa86c6513f30eec433b50c3e9fa9bb1623bd68f0d72aae904a",
+      "original_path": "/wp-content/uploads/2018/11/rPnbEDEg.jpeg"
+    },
+    {
+      "path": "/assets/images/young-patient.jpg",
+      "size": 198375,
+      "sha256": "37b1d0ac44d50df424a5078c5e0ff52fe5e50e06bf887fc55a49aa11ed38903a",
+      "original_path": "/wp-content/uploads/2018/11/y36ojIyg.jpeg"
+    },
+    {
+      "path": "/assets/documents/mission-report-2015.pdf",
+      "size": 211248,
+      "sha256": "02097899fc31b2df7e4792a36bc91623f4a16e610f9f46ae8f2a4b4b1c02d2b4",
+      "original_path": "/wp-content/uploads/2019/05/2015-Hearts4Kids-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/documents/newsletter-2015.pdf",
+      "size": 684529,
+      "sha256": "99c4f54fdcaffed475e1b17428000a87774df38ba8aa3a08dd09c4b84d22be30",
+      "original_path": "/wp-content/uploads/2019/05/2015-Newsletter.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2017.pdf",
+      "size": 156912,
+      "sha256": "ad7714a6a544cfe51296a6c8f3a84fd78223e565d2cd1c3a30ca95128e2df3c7",
+      "original_path": "/wp-content/uploads/2019/05/2017-Hearts4Kids-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/images/rotary-international.jpg",
+      "size": 51925,
+      "sha256": "c01b76e2f7b956ef153b6890533b570819a8d76133d581297dbf9ecc9cebb111",
+      "original_path": "/wp-content/uploads/2019/05/rotary-international-logo-1.jpg"
+    },
+    {
+      "path": "/assets/images/givealittle.png",
+      "size": 42432,
+      "sha256": "ba6d8282061c8f720c232cdea6443bb23863644ea28444873ba69daec46b62fb",
+      "original_path": "/wp-content/uploads/2019/11/givealittle_square.png"
+    },
+    {
+      "path": "/assets/documents/newsletter-2017.pdf",
+      "size": 648776,
+      "sha256": "77514ce128845961022f6b1d4df51ab10fa11a28f18cdde09494c8beafd9f77f",
+      "original_path": "/wp-content/uploads/2020/02/2017-H4K-Mission-Newsletter.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2018.pdf",
+      "size": 131410,
+      "sha256": "a88f248a6f5aca3b3eec193a8e825d6dedbd40ee46c54fac318c1821fb1ffb42",
+      "original_path": "/wp-content/uploads/2020/02/2018-Hearts4Kids-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2019.pdf",
+      "size": 124423,
+      "sha256": "4d7941308a03015cb5f1e51e44c417ed4e7b56687b71f5fa77b2ffdcc71eacce",
+      "original_path": "/wp-content/uploads/2020/03/2019-Hearts4Kids-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/images/helen-sargent.jpg",
+      "size": 17054,
+      "sha256": "119662b16ddf8e33547377010d0ec7f6dd9bfc6c1f4820b995b3a8ca672a93ee",
+      "original_path": "/wp-content/uploads/2022/10/Helen-S-and-Ana-K-300x200.jpg"
+    },
+    {
+      "path": "/assets/documents/mission-report-2023.pdf",
+      "size": 219031,
+      "sha256": "333b991860af8ab0840de709eae13c065f04312dccbd10fbdc3dae1a1d2fe46b",
+      "original_path": "/wp-content/uploads/2023/04/2023-Hearts4Kids-Paediatric-Cardiac-Surgical-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/documents/newsletter-2024.pdf",
+      "size": 295848,
+      "sha256": "311afed0979092fcf78b596ba6131dad0b0e7a3fd39fd1c33758800b4adbf045",
+      "original_path": "/wp-content/uploads/2024/10/Hearts4Kids-Newsletter-2024.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2024.pdf",
+      "size": 218385,
+      "sha256": "8f023bbe5e525a672d5f2df9e739eced5157dbe7488d5e0a16965d4ac9005ce7",
+      "original_path": "/wp-content/uploads/2024/10/Hearts4Kids-Paediatric-Cardiac-Surgical-Mission-Report-2024.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2014.pdf",
+      "size": 184409,
+      "sha256": "89851b697356e3200b08500314aa1388e4985bcd47a82fc64bd4330a0451649b",
+      "original_path": "/wp-content/uploads/2025/07/2014-Paediatric-Cardiac-Surgical-Mission-Report.pdf"
+    },
+    {
+      "path": "/assets/documents/fiji-sun-july-2025.jpg",
+      "size": 938084,
+      "sha256": "b2e1eb734e1f6e766a9f6bed408873c3098cde4cd5f5c9f0f4415b550fa8f8ea",
+      "original_path": "/wp-content/uploads/2025/08/2025-Fiji-Sun-Kiwi-Team-Offers-Free-Heart-Surgeries-July-team.jpeg"
+    },
+    {
+      "path": "/assets/images/hugo-trust.png",
+      "size": 56373,
+      "sha256": "6c19c4b1567fec31279f6c30b622d190c8e8491a2ee9424f3af795b2a9a2b4bf",
+      "original_path": "/wp-content/uploads/2025/08/hugo-logo.png"
+    },
+    {
+      "path": "/assets/documents/mission-report-2025-july.pdf",
+      "size": 240023,
+      "sha256": "8b62f9db36309a0955c0809225f4b69dcacda3a05f64c0a4da3938cc0fcbd1f9",
+      "original_path": "/wp-content/uploads/2025/09/Hearts4Kids-Paediatric-Cardiac-Surgical-Mission-Report-July-2025-Revised.pdf"
+    },
+    {
+      "path": "/assets/documents/mission-report-2025-october.pdf",
+      "size": 261928,
+      "sha256": "3b04f43a0fca4137bf738d790a600eb2dd873e87140a442ecfb270f01da235d3",
+      "original_path": "/wp-content/uploads/2026/01/Hearts4Kids-Paediatric-Cardiac-Surgical-Mission-Report-October-2025.pdf"
+    },
+    {
+      "path": "/assets/images/news-stuff.png",
+      "size": 134827,
+      "sha256": "e9bd866c09cfbd93a87a70adcc6817cdb78098faf12be488a9d897faf3b0692c",
+      "original_path": "/wp-content/uploads/2026/07/9Tzi8ywRz924XE3uHaD6DfGZQfjEdZd7oKlsiR53VLHvSZExpMzuRmKdwHbkL9PkJlkXOBprl4oyuXF6ly2VPZiBsevOFhigddFPdkmHilk-300x225.png"
+    },
+    {
+      "path": "/assets/images/news-one.jpg",
+      "source_url": "https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/963482464001/07c2b779-04c9-4ab7-b760-5b807de6b25c/acf1148c-8afa-4c15-b7be-b2c8a356a4d8/720x404/match/image.jpg",
+      "size": 40002,
+      "sha256": "e44b54311984ef76e4c757cdec33ebce6bd3c4621e0f1adca4bedba84ae4966a",
+      "original_path": "/assets/news/one-news.jpg"
+    },
+    {
+      "path": "/assets/images/news-rnz.jpg",
+      "source_url": "https://rnz-ressh.cloudinary.com/image/upload/s--XSFwWJqw--/c_scale,f_auto,q_auto,w_576/4O6TX18_gallery_image_42696",
+      "size": 36139,
+      "sha256": "51f5c7d0c0a9feee2f197bcbf46dcefdf41439ef5636e502cb954d9f768a7cbf",
+      "original_path": "/assets/news/rnz.jpg"
+    }
+  ],
+  "missing_assets": [],
+  "functional_changes": [
+    "WordPress contact form replaced by email link.",
+    "Search runs in the browser without a WordPress backend.",
+    "All media uses descriptive assets/images and assets/documents paths.",
+    "Legacy media URLs use a JavaScript fallback through the custom 404 page.",
+    "Report library supports year grouping and document-type filters.",
+    "Vimeo player loads only after selecting the film preview."
+  ]
+}

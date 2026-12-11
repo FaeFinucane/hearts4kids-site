@@ -1,0 +1,11 @@
+private/
+site/
+artifacts/
+migration-state.json
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example

@@ -1,0 +1,83 @@
+Hearts 4 Kids static website
+
+Build and preview with Python 3.10 or newer; no packages or WordPress required:
+
+    python3 build_site.py
+    python3 verify_site.py
+    python3 serve_site.py
+
+Open http://127.0.0.1:4173/. The preview server listens only on loopback and
+supports the same custom 404 page used by GitHub Pages.
+
+EDITING
+
+The four page bodies are simple, editable HTML in content/pages/. Navigation,
+the hero, team profiles, quotations and contact details are in content/site.json.
+Styles, scripts and icons are in public/assets/.
+
+Public media uses descriptive filenames in:
+
+    public/assets/documents/   Mission reports, newsletters and newspaper article
+    public/assets/images/      Photos, logos and news thumbnails
+
+The site/ directory is generated. Upload it to any static host. It contains
+only public HTML, CSS, JavaScript and media; no WordPress upload structure.
+public-content-manifest.json records the media hashes and original source URLs.
+Update a manifest entry when you intentionally replace an image or document.
+
+The report library groups all 13 documents by year and can filter reports,
+newsletters and media. The donation page provides the original Givealittle
+link, bank details, copy-account button and impact amounts. The homepage film
+loads the original Vimeo player on demand; without JavaScript it links to Vimeo.
+The contact action links to info@hearts4kids.org.nz. Search runs in the browser.
+
+The design pass removed the past October 2026 forthcoming-mission announcement
+from the homepage. The original announcement remains in the private recovery.
+Donation targets, impact costs, team profiles and sponsor acknowledgements are
+from the recovered site and should be included in any future editorial review.
+
+OLD LINKS
+
+content/legacy-urls.json maps original media URLs to their new asset URLs. The
+builder exports this mapping to assets/legacy-redirects.json. On GitHub Pages,
+404.html uses JavaScript to navigate known old image/PDF links to their new
+locations, including PDF fragment anchors. This is a browser fallback after a
+404 response, not an HTTP 301 redirect. Existing page paths are unchanged.
+
+The fallback needs a host that serves the custom 404.html. GitHub Pages and
+serve_site.py do so. Other static hosts may support native HTTP redirects,
+which can be generated from the same mapping. Non-JavaScript clients requesting
+old media URLs receive the 404 page; current links go directly to the new files.
+
+GITHUB PAGES
+
+Put the prepared source ZIP contents at the chosen repository's root. Enable
+Settings > Pages > GitHub Actions and publish the main branch. The workflow
+uploads only site/. It handles the project preview path automatically.
+
+A local project-path check is also available:
+
+    python3 build_site.py --base-path /repository-name
+    python3 verify_site.py --base-path /repository-name
+    python3 serve_site.py --base-path /repository-name
+
+Configure www.hearts4kids.org.nz as the repository's custom domain before the
+DNS cutover. Canonical links and the sitemap use this original domain. For
+Actions deployments, the custom domain is configured in repository settings.
+
+BROWSER CHECKS
+
+Optional checks require Firefox and requirements-browser.txt:
+
+    python3 -m venv /tmp/hearts4kids-browser-checks
+    /tmp/hearts4kids-browser-checks/bin/pip install -r requirements-browser.txt
+    /tmp/hearts4kids-browser-checks/bin/python check_browser.py
+
+The checker uses a temporary loopback server. It tests all four pages at
+320, 390, 768 and 1440 pixels, mobile navigation, search, document filters,
+media URL fallback, donation details and the on-demand film. Screenshots and
+results are saved under private/.
+
+The private/ and artifacts/ directories stay excluded from version control.
+The prepared public source archive includes only the maintained website and
+its build/test files. Historical recovery tools are not used by the site build.

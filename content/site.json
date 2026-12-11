@@ -1,0 +1,130 @@
+{
+  "name": "Hearts 4 Kids",
+  "domain": "www.hearts4kids.org.nz",
+  "description": "Caring for hearts across the Pacific",
+  "logo": "/assets/images/hearts4kids-logo.png",
+  "hero": {
+    "title": "Caring for hearts across the Pacific.",
+    "description": "A New Zealand volunteer medical team performing life saving surgery on children born with heart disease",
+    "image": "/assets/images/child-in-hospital.jpg",
+    "button_label": "Make a donation",
+    "button_link": "/donate/",
+    "image_alt": "A child smiling in hospital",
+    "eyebrow": "Volunteer-led heart care in the Pacific"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "path": "/",
+      "content": "pages/home.html",
+      "modified": "2026-12-07"
+    },
+    {
+      "title": "Reports & Newsletters",
+      "path": "/mission-report/",
+      "content": "pages/mission-report.html",
+      "modified": "2026-12-07",
+      "eyebrow": "Our work, in detail",
+      "heading": "Reports & newsletters.",
+      "description": "Mission reports, newsletters and stories from our work in the Pacific."
+    },
+    {
+      "title": "Sponsors",
+      "path": "/sponsors/",
+      "content": "pages/sponsors.html",
+      "modified": "2026-12-07",
+      "eyebrow": "The people behind the missions",
+      "heading": "Our supporters.",
+      "description": "The people and organisations who help our volunteer teams reach children across the Pacific."
+    },
+    {
+      "title": "Donate",
+      "path": "/donate/",
+      "content": "pages/donate.html",
+      "modified": "2026-12-07",
+      "eyebrow": "Make a donation",
+      "heading": "Help a child get the care they need.",
+      "description": "Support the volunteer medical teams giving children with heart disease a chance at a healthier future."
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Reports & Newsletters",
+      "path": "/mission-report/"
+    },
+    {
+      "label": "Our supporters",
+      "path": "/sponsors/"
+    },
+    {
+      "label": "Donate",
+      "path": "/donate/"
+    }
+  ],
+  "team": {
+    "title": "Expert hands. Generous hearts.",
+    "description": "We believe the integrity of the team of professionals volunteering time to our organisation is the reason to donate to Heart 4 Kids. Efficient, experienced, technically skilled and hard working.",
+    "members": [
+      {
+        "name": "Kirsten Finucane",
+        "role": "Surgical Team",
+        "description": "Before retiring, Kirsten was the Head of Paediatric and Congenital Cardiac Surgery at Starship and Auckland Hospitals",
+        "image": "/assets/images/kirsten-finucane.png"
+      },
+      {
+        "name": "John Wright",
+        "role": "Medical Team",
+        "description": "John is a paediatric cardiologist who trained in Medicine at Cambridge University and developed his career in Birmingham Children's cardiac unit over 20 years, particularly producing astounding results for complex neonatal surgery.",
+        "image": "/assets/images/john-wright.png"
+      },
+      {
+        "name": "Helen Sargent",
+        "role": "Surgical Team",
+        "description": "As a surgical nurse assistant, Helen’s main role is to assist the surgeon at the operations",
+        "image": "/assets/images/helen-sargent.jpg"
+      },
+      {
+        "name": "Keeley Lawson",
+        "role": "Surgical Team",
+        "description": "Keeley's role as an anaesthetic technician is to assist with the administration and monitoring of the anaesthetic during surgery",
+        "image": "/assets/images/keeley-lawson.png"
+      }
+    ]
+  },
+  "quotes": {
+    "title": "Why we keep coming back",
+    "items": [
+      {
+        "author": "Kirsten Finucane",
+        "text": "\"There are hundreds of children, from neighbouring countries of the Pacific that need our help to get life-saving cardiac care. They depend on the generosity and humanity of others to help them. I speak for the Hearts4Kids team when I say that we enjoy the privilege of using our expertise and time to reach some of the poorest children in the world to change their lives.\""
+      },
+      {
+        "author": "Carol Robinson",
+        "text": "\"Their operations have completely changed their quality of life, or saved children who were otherwise going to die, and their gratitude is overwhelming. When you experience it you just want to keep going back.”"
+      }
+    ]
+  },
+  "partners": [
+    {
+      "image": "/assets/images/friends-of-fiji.png",
+      "link": "#",
+      "name": "Friends of Fiji Heart Foundation"
+    },
+    {
+      "image": "/assets/images/romac.png",
+      "link": "#",
+      "name": "ROMAC — Rotary Oceania Medical Aid for Children"
+    }
+  ],
+  "contact": {
+    "title": "Get in touch",
+    "description": "We'd love to hear from you.  It may take a few days to answer because Hearts4Kids is run entirely by volunteers (all of whom work full time in our respective professions).",
+    "address_html": "<address>Hearts4Kids Trust<br>15 Eastbourne Rd<br>Remuera 1050<br>New Zealand</address>",
+    "email": "info@hearts4kids.org.nz"
+  },
+  "design_revision": 2
+}
