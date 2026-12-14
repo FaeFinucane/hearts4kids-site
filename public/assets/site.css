@@ -72,6 +72,11 @@ img { display: block; max-width: 100%; height: auto; }
 .photo-note { position: absolute; bottom: 22px; left: 22px; display: flex; align-items: center; gap: 8px; padding: 9px 13px; border-radius: 5px; background: #fffffff0; color: var(--ink); font-size: .67rem; font-weight: 550; }
 .note-dot { width: 6px; height: 6px; border-radius: 100%; background: var(--red); }
 /* The homepage story and film. */
+.mission-update { padding-block: 40px; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 40px; border-bottom: 1px solid var(--line); }
+.mission-update .eyebrow { margin-bottom: 12px; color: var(--red); }
+.mission-update h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+.mission-update-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.mission-update-links .text-link { min-height: 44px; }
 .section-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 90px; }
 .story-intro h2 { margin-bottom: 30px; }
 .story-intro > p:not(.eyebrow) { font-size: .96rem; }
@@ -289,6 +294,7 @@ img { display: block; max-width: 100%; height: auto; }
   .hero-photo > img { object-position: 24% 43%; }
   .photo-note { left: 16px; bottom: 16px; padding: 7px 10px; font-size: .62rem; }
   .section { padding-block: 60px; }
+  .mission-update { grid-template-columns: 1fr; gap: 22px; padding-block: 35px; }
   .section-grid { grid-template-columns: 1fr; gap: 35px; }
   .story-intro h2 { margin-bottom: 24px; }
   .story-intro h2 br { display: none; }

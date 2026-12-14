@@ -62,6 +62,12 @@ def main():
                     wait.until(lambda b: b.execute_script("return [...document.images].filter(i=>new URL(i.src).origin===location.origin).every(i=>i.complete&&i.naturalWidth>0)"))
                     overflow = browser.execute_script("return document.documentElement.scrollWidth > document.documentElement.clientWidth + 1")
                     assert not overflow, f"Horizontal overflow on {label} {path}"
+                    if path == "/":
+                        update = browser.find_element(By.CSS_SELECTOR, ".mission-update")
+                        assert "October 2026" in update.get_attribute("textContent")
+                        assert "16 children received free heart surgery!" in update.text
+                        for name in ("mission-report-2026.pdf", "newsletter-2026.pdf"):
+                            assert update.find_element(By.CSS_SELECTOR, f'a[href="/assets/documents/{name}"]').is_displayed()
                     for image in browser.find_elements(By.TAG_NAME, "img"):
                         src = image.get_attribute("src")
                         if urlsplit(src).netloc != urlsplit(origin).netloc and browser.execute_script("return arguments[0].complete && !arguments[0].naturalWidth", image):
@@ -85,13 +91,14 @@ def main():
             checks.append("Bank account copy button succeeds")
             browser.get(origin + "/mission-report/")
             all_cards = browser.find_elements(By.CSS_SELECTOR, "[data-document-kind]")
-            assert len(all_cards) == 13
-            for category, expected in (("newsletter", 3), ("media", 1), ("report", 9), ("all", 13)):
+            assert len(all_cards) == 15
+            assert "2026" in browser.find_element(By.CSS_SELECTOR, ".document-year h2").text
+            for category, expected in (("newsletter", 4), ("media", 1), ("report", 10), ("all", 15)):
                 browser.find_element(By.CSS_SELECTOR, f'[data-document-filter="{category}"]').click()
                 visible = [card for card in all_cards if card.is_displayed()]
                 assert len(visible) == expected, (category, len(visible))
                 assert browser.find_element(By.ID, "document-count").text.startswith(str(expected))
-            checks.append("All 13 documents retained; report/newsletter/media filters work")
+            checks.append("All 15 documents present with 2026 first; report/newsletter/media filters work")
             redirects = json.loads((ROOT / "content/legacy-urls.json").read_text())
             legacy_image = next(path for path in redirects if path.endswith("logo_white_bg.png"))
             browser.get(origin + legacy_image)

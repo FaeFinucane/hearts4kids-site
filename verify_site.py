@@ -109,7 +109,7 @@ def main():
     for asset in manifest["public_assets"]:
         if not asset["path"].startswith(("/assets/images/", "/assets/documents/")):
             errors.append(f"Media outside the new asset folders: {asset['path']}")
-        if redirects.get(asset["original_path"]) != asset["path"]:
+        if "original_path" in asset and redirects.get(asset["original_path"]) != asset["path"]:
             errors.append(f"Missing original media URL mapping: {asset['original_path']}")
     result = {"html_files": len(html_files), "local_references_checked": references,
               "media_files_verified": len(manifest["public_assets"]), "errors": errors,

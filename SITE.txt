@@ -22,17 +22,18 @@ Public media uses descriptive filenames in:
 
 The site/ directory is generated. Upload it to any static host. It contains
 only public HTML, CSS, JavaScript and media; no WordPress upload structure.
-public-content-manifest.json records the media hashes and original source URLs.
+public-content-manifest.json records media hashes and, for recovered media,
+original source URLs.
 Update a manifest entry when you intentionally replace an image or document.
 
-The report library groups all 13 documents by year and can filter reports,
+The report library groups all 15 documents by year and can filter reports,
 newsletters and media. The donation page provides the original Givealittle
 link, bank details, copy-account button and impact amounts. The homepage film
 loads the original Vimeo player on demand; without JavaScript it links to Vimeo.
 The contact action links to info@hearts4kids.org.nz. Search runs in the browser.
 
-The design pass removed the past October 2026 forthcoming-mission announcement
-from the homepage. The original announcement remains in the private recovery.
+The homepage includes the October 2026 result and links to the 2026 mission
+report and newsletter, which are also listed first in the document library.
 Donation targets, impact costs, team profiles and sponsor acknowledgements are
 from the recovered site and should be included in any future editorial review.
 

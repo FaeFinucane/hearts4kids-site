@@ -17,13 +17,13 @@
       "title": "Home",
       "path": "/",
       "content": "pages/home.html",
-      "modified": "2026-12-07"
+      "modified": "2026-12-14"
     },
     {
       "title": "Reports & Newsletters",
       "path": "/mission-report/",
       "content": "pages/mission-report.html",
-      "modified": "2026-12-07",
+      "modified": "2026-12-14",
       "eyebrow": "Our work, in detail",
       "heading": "Reports & newsletters.",
       "description": "Mission reports, newsletters and stories from our work in the Pacific."
